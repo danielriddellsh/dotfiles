@@ -1,3 +1,4 @@
+tap "azure/kubelogin", "https://github.com/Azure/homebrew-kubelogin"
 tap "danielriddell21/tap", trusted: { casks: ["galapagos", "gambit", "hegemony", "nemesis", "pandemonium", "rubix"] }
 tap "dapr/tap"
 tap "hashicorp/tap"
@@ -63,6 +64,8 @@ brew "starship"
 brew "uv"
 # Your CLI home video recorder
 brew "vhs"
+# A Kubernetes credential (exec) plugin implementing azure authentication
+brew "azure/kubelogin/kubelogin", trusted: true
 # just a release tool
 brew "danielriddell21/tap/letsgo", trusted: true
 # just a dev tool

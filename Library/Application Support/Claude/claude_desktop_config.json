@@ -69,10 +69,7 @@
           "colWeightsByMode": {},
           "rowSplit": 0.5,
           "draftNonce": 0,
-          "lastPrimaryCodeSession": {
-            "id": "local_4e2377ba-1de0-4e11-a747-e2d27b39ebf9",
-            "type": "local"
-          }
+          "lastPrimaryCodeSession": null
         },
         "version": 4
       },
@@ -106,7 +103,7 @@
       "epitaxy-auto-default-nudge-seen.ee527eec-9dda-4a4c-8211-5fd15f9dc899": true,
       "epitaxy-auto-entry-warning-seen.ee527eec-9dda-4a4c-8211-5fd15f9dc899": true,
       "epitaxy-auto-mode-consented.ee527eec-9dda-4a4c-8211-5fd15f9dc899": true,
-      "epitaxy-auto-mode-denial-count.ee527eec-9dda-4a4c-8211-5fd15f9dc899": 42,
+      "epitaxy-auto-mode-denial-count.ee527eec-9dda-4a4c-8211-5fd15f9dc899": 48,
       "epitaxy-split-suggestion": {
         "state": {
           "shownCount": 2,
@@ -419,6 +416,10 @@
           "base": "claude-opus-5-5",
           "kept": true
         },
+        "local_92454a09-8da0-4aed-ba81-293d0d885a59": {
+          "base": "claude-sonnet-5-5",
+          "kept": true
+        },
         "local_4e2377ba-1de0-4e11-a747-e2d27b39ebf9": {
           "base": "claude-opus-5-5",
           "kept": true
@@ -435,7 +436,8 @@
         "waiting-session:bg3mnnrgvc": "2fj8wipuxzh",
         "waiting-session:9bx3ttb4cs": "acz9gh2y1w",
         "resume-session:1yizdckivd0": "1rf0jgeodt",
-        "continue-branch:6td5ozod1l": "emhgni9yrs"
+        "continue-branch:6td5ozod1l": "emhgni9yrs",
+        "continue-branch:dck9x1xmtp": "2dxem0fztdy"
       },
       "epitaxy-folder-permission-mode-v2.ee527eec-9dda-4a4c-8211-5fd15f9dc899": {
         "/Users/dan/Github/orpheus": "auto",
@@ -452,7 +454,8 @@
         "/Users/dan/Github/talos": "auto",
         "/Users/dan/Github/gopher-dojo": "auto",
         "/Users/dan/Github/orpheus-docs": "auto",
-        "/Users/dan/Github/skills": "auto"
+        "/Users/dan/Github/skills": "auto",
+        "scratch:": "auto"
       },
       "epitaxy-perm-mode-acks-v2.ee527eec-9dda-4a4c-8211-5fd15f9dc899": [
         "/Users/dan/Github/orpheus:auto",
@@ -460,7 +463,8 @@
         "/Users/dan/github/orpheus-docs:auto",
         "/Users/dan/Github/api:auto",
         "/Users/dan/Github/athena:auto",
-        "/Users/dan/Github/talos:bypassPermissions"
+        "/Users/dan/Github/talos:bypassPermissions",
+        "/Users/dan/Github/orpheus:bypassPermissions"
       ],
       "ultrathinkAvailable.claude-sonnet-5-5.ee527eec-9dda-4a4c-8211-5fd15f9dc899": true,
       "ultrathinkAvailable.claude-opus-5-5.ee527eec-9dda-4a4c-8211-5fd15f9dc899": true
