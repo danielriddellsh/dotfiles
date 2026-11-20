@@ -65,5 +65,8 @@
   "tui": "fullscreen",
   "autoMemoryEnabled": false,
   "theme": "dark",
-  "agentPushNotifEnabled": true
+  "agentPushNotifEnabled": true,
+  "sandbox": {
+    "enabled": false
+  }
 }

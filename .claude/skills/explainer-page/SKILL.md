@@ -7,7 +7,7 @@ description: House style for explainer pages published as artifacts — why a to
 
 Single-file HTML pages that explain why a tool exists, how a subsystem works, or what changed and why. Readers are mixed: engineers, plus support, product and finance people who don't read code. The page must work for both without talking down to either.
 
-Reference pages: "Why Talos exists" (https://claude.ai/artifact/9ch8iSCi97AypNybKmfsGQ, green accent) and "Admin and debug servers" (https://claude.ai/artifact/QRmqKzfvnNzkmVVW777fKc, PostgreSQL blue accent). For a proposal page with guided demos, see "Orpheus release tags" (https://claude.ai/artifact/1SDevoxnhjnsegwBsV29Pw, GitHub palette). For an ideas page with an ideas row, question cards and mock-ups, see "Dan's bucket list (Orpheus quality engineering)" (https://claude.ai/artifact/7auh73jXXycx7qhGW277nD, teal accent). Read one with the Artifact tool when unsure how a component should look.
+Reference pages: "Why Talos exists" (https://claude.ai/artifact/9ch8iSCi97AypNybKmfsGQ, green accent) and "Admin and debug servers" (https://claude.ai/artifact/QRmqKzfvnNzkmVVW777fKc, PostgreSQL blue accent). For a proposal page with guided demos, see "Orpheus release tags" (https://claude.ai/artifact/1SDevoxnhjnsegwBsV29Pw, GitHub palette). For an ideas page with a stage map, one tab template for every idea and an order of work, see "Dan's bucket list (Orpheus quality engineering)" (https://claude.ai/artifact/7auh73jXXycx7qhGW277nD, teal accent). Read one with the Artifact tool when unsure how a component should look.
 
 ## Writing
 
@@ -23,6 +23,7 @@ Reference pages: "Why Talos exists" (https://claude.ai/artifact/9ch8iSCi97AypNyb
 - Headings are plain, sentence-case phrases a reader would ask: "The problems it solves", "What each health check means", "Why it is safe to trust", "What it doesn't do". Problem titles state the problem as a fact: "A database blip restarted every instance".
 - The page title is a 2–4 word name ("Why Talos exists", "Admin and debug servers"). Use it for both `<title>` and `<h1>`.
 - Problem cards are short: one or two sentences, then a one-line fix. State the consequence, not a missing feature: "A late release ships other changes", not "Nonprod has no versions".
+- Give each idea, tool or component one name and use it everywhere: card, tab, heading, diagram labels, Read more. Before publishing, search the file for every older or alternative name.
 - A draft or proposal gets one quiet line under the lede ("Draft for discussion. Nothing here is decided yet."). Don't use a badge, and don't mix in other caveats. A practical detail such as "6 of 31 modules shown" goes next to the thing it describes.
 
 ## Page structure
@@ -30,7 +31,7 @@ Reference pages: "Why Talos exists" (https://claude.ai/artifact/9ch8iSCi97AypNyb
 Use these sections in this order and leave out any that don't fit. Bands alternate between tinted and plain, starting with tinted.
 
 1. **Hero** (tinted). Two columns. Left: an optional 64px logo, the h1, and a lede of 2–3 sentences saying what it is and why it matters. Right: a "jobs" card with one row per job, route or component. Each row has a bold name (mono if it's a route), a right-aligned accent label for when it happens or who uses it ("Every new issue", "Prometheus", "A person"), and one sentence below. Optional grey group rows split the card ("Admin server on :8090 · always on"). Use the jobs card for up to 4 parts of one system. For more items, or for separate ideas, use the ideas page layout.
-2. **The problems it solves** (plain). An intro paragraph naming the one root cause the problems share. Then a 2×2 grid of cards, each with an h3 problem, a paragraph on why it hurts, and a left-ruled paragraph starting with a bold accent label ("Fix:" or "<Name>:") that gives the answer. Use the grid only for exactly 4 problems. For any other count, use question cards.
+2. **The problems it solves** (plain). An intro paragraph naming the one root cause the problems share. Then a 2×2 grid of cards, each with an h3 problem, a paragraph on why it hurts, and a left-ruled paragraph starting with a bold accent label ("Fix:" or "<Name>:") that gives the answer. Use the grid only for exactly 4 problems. For any other count, stack the same cards in one column.
 3. **How it works** (tinted). One picture: an inline SVG diagram, a realistic example such as a comment thread, or a step sequence. When there is explanatory text, use the split layout: on the left a heading, paragraph and bullets with bold lead-ins; on the right the picture.
 4. **Detail sections** (alternating), as many as needed, built from the components below: a two-column "You do / It does" table card, numbered failure walkthroughs (failing step in red), terminal blocks with copy buttons and real output, and query or idea cards.
 5. **Trust or safety** (tinted). Show thresholds as a segmented bar with a scale underneath, then 3–4 guard columns. Each guard has an accent top rule (amber for warnings), an h3, and 1–2 sentences.
@@ -39,7 +40,7 @@ Use these sections in this order and leave out any that don't fit. Bands alterna
 
 A proposal page (today against a change) swaps sections 3–6 for: an interactive demo of today, the proposal cards, an interactive demo of the proposal, a tool comparison and, last before the footer, "Still to work out". When the proposal is a choice between options rather than a change over time, use an option switcher in "How it works" instead of the two demos. The components are below.
 
-An ideas page (several separate improvements, each framed by the question it answers) uses: a one-column hero, an ideas row, question cards, one diagram showing where each idea fits in a real sequence (the life of a change, a customer journey), one tabbed band holding every idea, "Still to work out", then the closing. Order ideas by that sequence, and keep the same order in the row, the question cards and the diagram.
+An ideas page (several separate improvements, each framed by the question it answers) uses: a one-column hero with a status count, a stage map, one tabbed band holding every idea, "Order of work", then the closing. Order ideas by a real sequence (the life of a change, a customer journey) and keep that order in the map and the tabs. Each idea's problem lives in its own tab, beside its fix, never in a separate band of question cards.
 
 When you add or remove a band, re-check the tinted and plain alternation of every band after it, closing included.
 
@@ -56,22 +57,31 @@ When you add or remove a band, re-check the tinted and plain alternation of ever
 
 ## Ideas page components
 
-- **Ideas row.** One card per idea, each a link to its tab: a thumbnail, an accent uppercase stage label ("Review · every PR"), a bold title and one sentence. The thumbnail is a 200×72 SVG in a bordered `--bg` box that sketches the idea's own picture (a checklist, a trend line, a run grid), drawn only from tokens. One row of up to 7 when it fits. Otherwise split into rows as even as the count allows (3 + 3, 4 + 3), never leaving a card on its own. At 1000px each card becomes a row with the thumbnail on the left. At 520px stack them.
-- **Finished ideas stay in the set.** An idea that is already built is a normal card in the ideas row, with its own question card, tab and place in the diagram, like every other idea. Never move it to a separate strip, and count it in the heading ("Seven ideas"). Mark it with an `--ok` green token (light about `#1d7a3e` on `#e2f3e7`, dark about `#6fd38f` on `#16301f`), kept separate from the accent: a green border, a tick on its thumbnail, a green stage label ("Run · done"), a tick on its tab, "Done:" in place of "Idea:" on its question card, and a badge that says just "Done".
-- **Question cards.** Full-width cards with an uppercase faint stage label across the top, then two columns: on the left the question as an h3 and why it hurts, and on the right a left-ruled "Idea:" paragraph. Write the question the way a person on the team would ask it ("Is the platform healthy right now?"). Under 820px they stack.
-- **Where each idea fits.** An SVG with one box per stage of the real sequence, each naming its idea in accent. Underneath, a second row says who finds the failure there today. Box the worst one in red ("A customer or support").
-- **Tabbed idea detail.** One band, "Each idea in detail", with a tab per idea in the diagram's order. Each tab is a stage label above the idea's name. Tabs never scroll sideways. Each panel keeps the split layout, uses an h3 with class `ph` for its heading, and ends with Back and Next buttons naming the neighbouring ideas. Follow the ARIA tabs pattern (roles, `aria-selected`, roving `tabindex`, arrow keys plus Home and End). Links to an idea from the ideas row, and a matching `#id` in the URL, open its tab and scroll to the band. The panel's id is that hash name: ASCII letters, digits and hyphens only. Only the first panel shows on load; the rest carry `hidden`. Generate the Back and Next buttons in script from the tab titles so they never go stale. A minimal set of rules:
+- **Status.** Every idea carries exactly one of three statuses, shown as a chip on its map card and its tab and counted in the hero ("1 done · 2 in progress · 6 ideas"): **Idea** (faint, neutral), **In progress · n of m** (amber, with the real count of steps or jobs done) and **Done** (an `--ok` green token, light about `#1d7a3e` on `#e2f3e7`, dark about `#6fd38f` on `#16301f`, kept separate from the accent). Finished and in-progress ideas stay in the set with their own card, tab and place in every diagram, never in a separate strip.
+- **Stage map.** The page's only overview of the ideas. One bordered table, one row per stage of the real sequence: on the left the stage name and a faint detail ("Review · pull request"); in the middle that stage's idea cards; on the right "Who finds it today", with the worst row boxed in red ("A customer or support"). Each idea card links to its tab and holds a thumbnail, a status chip, the name and one sentence. At 1000px the cards stack inside the row; at 640px the whole row stacks.
+- **Thumbnails.** A 200×72 SVG in a bordered box that pictures the idea's own mechanism (a profile switch over a laptop and a cluster, jobs riding a conveyor belt into a worker, a trend line drawing itself), drawn only from tokens. Avoid a row of labelled boxes. The thumbnail shows the idea, never its progress: status lives in the chip. A thumbnail may loop a small animation of its mechanism; it plays only on hover or focus, its still frame is the complete picture, and reduced motion stops it.
+- **Idea tab template.** Every panel uses the same sections in this order, so readers learn the layout once:
+  1. A strip with a stage chip ("Deploy · every deploy") and the status chip, then the idea's name as an h3 with class `ph`.
+  2. Two boxes side by side: "The problem today" (red tint) holding the question as a person on the team would ask it and 1–2 sentences on why it hurts, and "The idea" (accent tint; "What's done" in green for a finished idea) in one sentence.
+  3. "Evidence": 2–3 stat tiles of real numbers, with one tag saying where they came from and when ("Real data · 8 Nov 2026").
+  4. "How it works": exactly four short cards, a bold lead-in and one sentence each.
+  5. The pictures: one main visual, or two side by side, each tagged "Example" (dashed) or "Real data" (green). A wide diagram goes full width above any pair.
+  6. A footer with "Still to work out" (amber rule, the idea's own open question or risk) beside "Deep dive" (the companion page callout, or "No deep dive yet").
+  
+  Back and Next buttons, generated in script from the tab titles, close every panel.
+- **Tabbed idea detail.** One band, "Each idea in detail", with a tab per idea in the map's order. Each tab is a stage label above the idea's name, with a `3/4` or ✓ mark for in-progress and done ideas. The tab row stays on one line and scrolls sideways with a thin scrollbar; selecting a tab out of view scrolls it into view. Follow the ARIA tabs pattern (roles, `aria-selected`, roving `tabindex`, arrow keys plus Home and End). Links to an idea from the map, and a matching `#id` in the URL, open its tab and scroll to the band. The panel's id is that hash name: ASCII letters, digits and hyphens only. Only the first panel shows on load; the rest carry `hidden`. A minimal set of rules:
   ```css
-  .tabs { display:flex; flex-wrap:wrap; gap:0.5rem; }
-  .tab { display:grid; gap:0.05rem; text-align:left; font:inherit; background:var(--surface); border:1px solid var(--line); border-radius:12px; padding:0.55rem 1rem; cursor:pointer; }
+  .tabs { position:relative; display:flex; flex-wrap:nowrap; gap:0.5rem; overflow-x:auto; padding:4px 4px 0.75rem; margin:-4px -4px 0; scrollbar-width:thin; }
+  .tab { flex:none; white-space:nowrap; display:grid; gap:0.05rem; text-align:left; font:inherit; background:var(--surface); border:1px solid var(--line); border-radius:12px; padding:0.55rem 1rem; cursor:pointer; }
   .tab .stage { font-size:0.74rem; font-weight:500; letter-spacing:0.04em; text-transform:uppercase; color:var(--faint); }
   .tab b { color:var(--ink); font-weight:500; }
   .tab[aria-selected="true"] { background:var(--tint); border-color:var(--accent); }
   .tab[aria-selected="true"] .stage, .tab[aria-selected="true"] b { color:var(--accent); }
   .tabpanel { padding-top:2.5rem; } .tabpanel .ph { font-size:clamp(1.4rem,2.6vw,1.8rem); }
   .panel-nav { display:flex; justify-content:space-between; gap:1rem; margin-top:2.5rem; padding-top:1.25rem; border-top:1px solid var(--line); }
-  @media (max-width:520px) { .tabs { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); } }
   ```
+- **Order of work.** The band after the tabs, replacing "Still to work out" on an ideas page. One sentence naming which ideas can start now and which wait on another, then an SVG with one box per idea in its status colour, solid arrows for "needed first" and dashed for "helps, not blocking". Cross-cutting risks go here; every other risk lives in its idea's tab.
+- **Architecture as a moving picture.** When an idea is a running system (a bot, a pipeline, a queue), its main visual shows work flowing through it: event sources on the left, a receiver, the queue drawn as a conveyor belt carrying job tokens, the worker, then the outputs, with any hand-off to a person in amber. The belt may move; nothing else should.
 - **Companion page content and callout.** When an idea already has its own page (a proposal artifact or an explainer), bring its content into the panel, not only a link. Carry over its main picture, redrawn with this page's tokens and `.dg` classes (its real diagram, not a list of routes), plus its key points and any real output. Then end the panel with a callout card: a 1px accent border, the page's name as a bold accent title, and one line on what it covers. List it in Read more as well. Find such pages with the Artifact tool's `list` action before writing, and read each one so the panel's summary matches it.
 - **A picture in every idea panel.** Text and a table alone read as thin. Give each panel at least one: a diagram, a mock-up, an example run or real terminal output.
 - **Mock-ups.** Build these from tokens, never screenshots:
@@ -84,7 +94,7 @@ When you add or remove a band, re-check the tinted and plain alternation of ever
 
 - Fonts: Figtree (400, 500, 700, italic 400) and IBM Plex Mono 400, loaded from Google Fonts.
 - Use one accent hue per page, chosen to suit the subject. Amber and red are reserved for warning and failure states. Nothing else is coloured. Neutrals are tinted slightly towards the accent.
-- No shadows, gradients, icons or decorative animation. Separate things with 1px borders, band tints and whitespace.
+- No shadows, gradients or icons. Separate things with 1px borders, band tints and whitespace. Motion is allowed only where it shows a mechanism (a belt moving, a check ticking in), under `prefers-reduced-motion` control.
 - Content goes up to 76rem wide. Any block of prose is capped at 46rem (about 60 characters a line).
 - Radii are 14px for cards, 12px for small cards and 10px for links and bars.
 - Breakpoints are 1000, 820 and 520px. Grids go from 4 to 2 to 1 columns, splits stack, and band side padding drops to 1rem. No horizontal page scroll at phone width.
@@ -228,7 +238,9 @@ For pages about GitHub workflows (releases, PRs, CI), use GitHub's Primer colour
 
 ## Before publishing
 
-Check every number and name against its source. Make sure every example is real or labelled. Cut any sentence that repeats another. Check the page at 375px wide and in dark mode.
+Check every number and name against its source. Make sure every example is real or labelled. Cut any sentence that repeats another.
+
+Then look at it the way readers will: load the `claude-for-safari` skill, open the published artifact URL in the user's Safari (it is signed in to claude.ai, so it renders the real page), and screenshot it at desktop width, at 375px and in dark mode. Click every tab, switcher and demo step once. Fix what you see, republish, and look again. Fall back to a local headless browser only when Safari is unavailable, and say so.
 
 ## Working on the page together
 

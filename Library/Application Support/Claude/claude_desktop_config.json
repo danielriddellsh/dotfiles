@@ -69,7 +69,10 @@
           "colWeightsByMode": {},
           "rowSplit": 0.5,
           "draftNonce": 0,
-          "lastPrimaryCodeSession": null
+          "lastPrimaryCodeSession": {
+            "id": "local_c495a74e-110e-45ee-af3b-590638e3f82e",
+            "type": "local"
+          }
         },
         "version": 4
       },
@@ -103,7 +106,7 @@
       "epitaxy-auto-default-nudge-seen.ee527eec-9dda-4a4c-8211-5fd15f9dc899": true,
       "epitaxy-auto-entry-warning-seen.ee527eec-9dda-4a4c-8211-5fd15f9dc899": true,
       "epitaxy-auto-mode-consented.ee527eec-9dda-4a4c-8211-5fd15f9dc899": true,
-      "epitaxy-auto-mode-denial-count.ee527eec-9dda-4a4c-8211-5fd15f9dc899": 48,
+      "epitaxy-auto-mode-denial-count.ee527eec-9dda-4a4c-8211-5fd15f9dc899": 51,
       "epitaxy-split-suggestion": {
         "state": {
           "shownCount": 2,
@@ -423,6 +426,22 @@
         "local_4e2377ba-1de0-4e11-a747-e2d27b39ebf9": {
           "base": "claude-opus-5-5",
           "kept": true
+        },
+        "local_30818728-42ba-4c82-9172-d8b43bf7e034": {
+          "base": "claude-opus-5-5",
+          "kept": true
+        },
+        "local_57f95802-7378-4cdf-a64f-5c650be17adc": {
+          "base": "claude-sonnet-5-5",
+          "kept": true
+        },
+        "local_95bc3fba-cde5-46b7-9ec4-eee4303086c9": {
+          "base": "claude-sonnet-5-5",
+          "kept": true
+        },
+        "local_84531089-b85d-4db8-bed1-ac3faf51630b": {
+          "base": "claude-sonnet-5-5",
+          "kept": true
         }
       },
       "epitaxy-default-transcript-view-nudge": {
@@ -455,7 +474,8 @@
         "/Users/dan/Github/gopher-dojo": "auto",
         "/Users/dan/Github/orpheus-docs": "auto",
         "/Users/dan/Github/skills": "auto",
-        "scratch:": "auto"
+        "scratch:": "auto",
+        "/Users/dan/Github/orpheus-aks": "auto"
       },
       "epitaxy-perm-mode-acks-v2.ee527eec-9dda-4a4c-8211-5fd15f9dc899": [
         "/Users/dan/Github/orpheus:auto",

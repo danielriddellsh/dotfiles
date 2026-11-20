@@ -11,3 +11,7 @@
 - Do **not** credit or mention Claude in commit messages or branch names (no `Co-Authored-By: Claude`, no "Generated with Claude") unless I explicitly ask.
 - Commit messages: keep them simple and follow [Conventional Commits](https://www.conventionalcommits.org/) — `<type>(<scope>): <summary>`, imperative, lowercase summary. Add a short body only when the "why" isn't obvious.
 - Branch names: simple and descriptive, conventional style — `<type>/<short-kebab-summary>` (e.g. `feat/ledger-accounts-list`).
+
+## Seeing pages
+
+- To see a page as I see it (a published artifact, claude.ai, Jira, Grafana, any signed-in site), load the `claude-for-safari` skill and use my real Safari. After publishing or changing an artifact, open its URL there and screenshot it before calling it done. Use a headless browser only when Safari is unavailable, and say so.
