@@ -26,6 +26,10 @@
     "coworkHipaaRestricted": false,
     "orgWorkAcrossAppsDisabled": false,
     "ccdScheduledTasksEnabled": true,
+    "dnsRetrySoonerLatched": true,
+    "customShortcutsLatched": true,
+    "errorReportsToIntakeLatched": true,
+    "runRecordsToIntakeLatched": true,
     "sidebarMode": "epitaxy",
     "bypassPermissionsModeEnabled": true,
     "bypassPermissionsOptInByAccount": {
@@ -70,7 +74,7 @@
           "rowSplit": 0.5,
           "draftNonce": 0,
           "lastPrimaryCodeSession": {
-            "id": "local_c495a74e-110e-45ee-af3b-590638e3f82e",
+            "id": "local_6c63cc62-01e5-4637-8f35-7176a22fb415",
             "type": "local"
           }
         },
@@ -106,7 +110,7 @@
       "epitaxy-auto-default-nudge-seen.ee527eec-9dda-4a4c-8211-5fd15f9dc899": true,
       "epitaxy-auto-entry-warning-seen.ee527eec-9dda-4a4c-8211-5fd15f9dc899": true,
       "epitaxy-auto-mode-consented.ee527eec-9dda-4a4c-8211-5fd15f9dc899": true,
-      "epitaxy-auto-mode-denial-count.ee527eec-9dda-4a4c-8211-5fd15f9dc899": 51,
+      "epitaxy-auto-mode-denial-count.ee527eec-9dda-4a4c-8211-5fd15f9dc899": 55,
       "epitaxy-split-suggestion": {
         "state": {
           "shownCount": 2,
@@ -488,6 +492,7 @@
       ],
       "ultrathinkAvailable.claude-sonnet-5-5.ee527eec-9dda-4a4c-8211-5fd15f9dc899": true,
       "ultrathinkAvailable.claude-opus-5-5.ee527eec-9dda-4a4c-8211-5fd15f9dc899": true
-    }
+    },
+    "pageCodeCacheOffLatched": true
   }
 }

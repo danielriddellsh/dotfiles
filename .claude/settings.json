@@ -26,7 +26,8 @@
     "picture-this@danielriddell21-skills": true,
     "savvy-flow@claude-kit": true,
     "savvy-progress@claude-kit": false,
-    "session-band@claude-kit": false
+    "session-band@claude-kit": false,
+    "floorplan@floorplan": true
   },
   "extraKnownMarketplaces": {
     "cc-arcade": {
@@ -58,7 +59,16 @@
         "source": "git",
         "url": "https://github.com/johnnyvizz/claude-kit.git"
       }
+    },
+    "floorplan": {
+      "source": {
+        "source": "git",
+        "url": "https://github.com/haydenschmitty/floorplan.git"
+      }
     }
+  },
+  "sandbox": {
+    "enabled": false
   },
   "effortLevel": "medium",
   "askUserQuestionTimeout": "10m",
@@ -66,7 +76,5 @@
   "autoMemoryEnabled": false,
   "theme": "dark",
   "agentPushNotifEnabled": true,
-  "sandbox": {
-    "enabled": false
-  }
+  "skipWorkflowUsageWarning": true
 }
