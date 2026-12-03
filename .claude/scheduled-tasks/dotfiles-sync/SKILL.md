@@ -19,8 +19,6 @@ Work through these steps:
 ~/.config/gh/config.yml
 ~/.docker/config.json
 ~/.config/git/ignore
-~/.pi/agent/settings.json
-~/.pi/agent/npm/package.json
 ~/.claude/settings.json
 ~/.claude/scheduled-tasks/ (all SKILL.md files)
 ~/.claude/skills/ (all SKILL.md files)

@@ -33,8 +33,6 @@ link "Library/Application Support/Code/User/settings.json"
 link "Library/Application Support/iTerm2/DynamicProfiles/Profiles.json"
 link ".config/git/ignore"
 link ".docker/config.json"
-link ".pi/agent/settings.json"
-link ".pi/agent/npm/package.json"
 link ".claude/settings.json"
 
 # Claude skills/tasks must be real files — scheduler writes to them

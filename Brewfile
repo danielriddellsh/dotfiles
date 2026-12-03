@@ -54,8 +54,6 @@ brew "lazygit"
 brew "libpq"
 # Deep clean and optimize your Mac
 brew "mole"
-# AI agent toolkit
-brew "pi-coding-agent"
 # Static analysis and lint tool, for (ba)sh scripts
 brew "shellcheck"
 # Cross-shell prompt for astronauts
