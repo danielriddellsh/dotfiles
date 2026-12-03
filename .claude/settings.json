@@ -10,7 +10,6 @@
   },
   "enabledPlugins": {
     "caveman@caveman": true,
-    "cc-arcade@cc-arcade": true,
     "skins@hellosverre-mods": true,
     "filetree@claude-code-filetree": true,
     "are-you-sure-bro@danielriddell21-skills": false,
@@ -72,9 +71,16 @@
   },
   "effortLevel": "medium",
   "askUserQuestionTimeout": "10m",
+  "pluginConfigs": {
+    "filetree@claude-code-filetree": {
+      "options": {
+        "shimmer": "on"
+      }
+    }
+  },
   "tui": "fullscreen",
   "autoMemoryEnabled": false,
+  "skipWorkflowUsageWarning": true,
   "theme": "dark",
-  "agentPushNotifEnabled": true,
-  "skipWorkflowUsageWarning": true
+  "agentPushNotifEnabled": true
 }
