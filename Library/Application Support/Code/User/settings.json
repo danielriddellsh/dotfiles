@@ -130,6 +130,14 @@
     "git.autofetch": true,
     "terminal.integrated.initialHint": false,
     "chat.disableAIFeatures": true,
+    "explorer.fileNesting.enabled": true,
+    "explorer.fileNesting.expand": false,
+    "explorer.fileNesting.patterns": {
+        "*.go": "${capture}_test.go, ${capture}_mock.go, ${capture}_mock_test.go, ${capture}_string.go, ${capture}_gen.go, ${capture}_integration_test.go, ${capture}_e2e_test.go",
+        "*.proto": "${capture}.pb.go, ${capture}_grpc.pb.go, ${capture}.pb.gw.go, ${capture}.pb.validate.go",
+        "go.mod": "go.sum",
+        "go.work": "go.work.sum"
+    },
     "yaml.disableSchemaDetection": [
         "**/.github/workflows/*.yml",
         "**/.github/workflows/*.yaml",

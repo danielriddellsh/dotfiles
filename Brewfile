@@ -30,6 +30,8 @@ brew "fish"
 brew "flyway"
 # GitHub command-line tool
 brew "gh"
+# Highly customizable changelog generator
+brew "git-cliff"
 # Open source programming language to build simple/reliable/efficient software
 brew "go"
 # Fast linters runner for Go
@@ -78,6 +80,7 @@ cask "bruno"
 cask "claude"
 # Terminal-based AI coding assistant
 cask "claude-code"
+# Fira Code patched with Nerd Fonts developer icons
 cask "font-fira-code-nerd-font"
 # Kubernetes IDE
 cask "freelens"

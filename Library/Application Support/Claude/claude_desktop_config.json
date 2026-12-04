@@ -26,8 +26,9 @@
     "coworkHipaaRestricted": false,
     "orgWorkAcrossAppsDisabled": false,
     "ccdScheduledTasksEnabled": true,
-    "dnsRetrySoonerLatched": true,
+    "pageCodeCacheOffLatched": true,
     "customShortcutsLatched": true,
+    "lateLaunchLoadsDisabledLatched": false,
     "errorReportsToIntakeLatched": true,
     "runRecordsToIntakeLatched": true,
     "sidebarMode": "epitaxy",
@@ -74,7 +75,7 @@
           "rowSplit": 0.5,
           "draftNonce": 0,
           "lastPrimaryCodeSession": {
-            "id": "local_6c63cc62-01e5-4637-8f35-7176a22fb415",
+            "id": "local_c78bc860-3515-4552-833f-804836ebf105",
             "type": "local"
           }
         },
@@ -110,7 +111,7 @@
       "epitaxy-auto-default-nudge-seen.ee527eec-9dda-4a4c-8211-5fd15f9dc899": true,
       "epitaxy-auto-entry-warning-seen.ee527eec-9dda-4a4c-8211-5fd15f9dc899": true,
       "epitaxy-auto-mode-consented.ee527eec-9dda-4a4c-8211-5fd15f9dc899": true,
-      "epitaxy-auto-mode-denial-count.ee527eec-9dda-4a4c-8211-5fd15f9dc899": 55,
+      "epitaxy-auto-mode-denial-count.ee527eec-9dda-4a4c-8211-5fd15f9dc899": 60,
       "epitaxy-split-suggestion": {
         "state": {
           "shownCount": 2,
@@ -460,7 +461,8 @@
         "waiting-session:9bx3ttb4cs": "acz9gh2y1w",
         "resume-session:1yizdckivd0": "1rf0jgeodt",
         "continue-branch:6td5ozod1l": "emhgni9yrs",
-        "continue-branch:dck9x1xmtp": "2dxem0fztdy"
+        "continue-branch:dck9x1xmtp": "2dxem0fztdy",
+        "cedar-ledger": ""
       },
       "epitaxy-folder-permission-mode-v2.ee527eec-9dda-4a4c-8211-5fd15f9dc899": {
         "/Users/dan/Github/orpheus": "auto",
@@ -491,8 +493,12 @@
         "/Users/dan/Github/orpheus:bypassPermissions"
       ],
       "ultrathinkAvailable.claude-sonnet-5-5.ee527eec-9dda-4a4c-8211-5fd15f9dc899": true,
-      "ultrathinkAvailable.claude-opus-5-5.ee527eec-9dda-4a4c-8211-5fd15f9dc899": true
+      "ultrathinkAvailable.claude-opus-5-5.ee527eec-9dda-4a4c-8211-5fd15f9dc899": true,
+      "code-mobile-banner-dismissed-at.ee527eec-9dda-4a4c-8211-5fd15f9dc899": 1790757465289,
+      "epitaxy-silken-mitten-seen.ee527eec-9dda-4a4c-8211-5fd15f9dc899": true
     },
-    "pageCodeCacheOffLatched": true
+    "launchWorkHoldDisabledLatched": true,
+    "crashpadUploadLatched": true,
+    "launchChunkCacheLatched": true
   }
 }
