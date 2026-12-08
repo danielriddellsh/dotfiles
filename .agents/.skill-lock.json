@@ -1,0 +1,53 @@
+{
+  "dismissed": {
+    "findSkillsPrompt": true
+  },
+  "lastSelectedAgents": [
+    "amp",
+    "cline",
+    "codex",
+    "cursor",
+    "droid",
+    "fx",
+    "gemini-cli",
+    "github-copilot",
+    "kilo",
+    "kimi-code-cli",
+    "opencode",
+    "pi",
+    "warp",
+    "zed",
+    "claude-code"
+  ],
+  "skills": {
+    "claude-for-safari": {
+      "installedAt": "2026-10-26T15:13:46.179Z",
+      "skillFolderHash": "8e0e6ed3c55c0b40aebd2c94eec71a74bee40acf",
+      "skillPath": "SKILL.md",
+      "source": "SDLLL/claude-for-safari",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/SDLLL/claude-for-safari.git",
+      "updatedAt": "2026-11-06T11:37:39.524Z"
+    },
+    "find-skills": {
+      "installedAt": "2026-09-22T09:16:24.617Z",
+      "skillFolderHash": "76a98a285cb0434f3d39e1a873823556330e398b",
+      "skillPath": "skills/find-skills/SKILL.md",
+      "source": "vercel-labs/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/vercel-labs/skills.git",
+      "updatedAt": "2026-09-22T09:16:24.617Z"
+    },
+    "gh-stack": {
+      "commit": "80b6d6e910cc1b7eaa26b961d7721ade21084fed",
+      "installedAt": "2026-12-08T19:08:39.648Z",
+      "skillFolderHash": "1f58c48379bc9fcab68e8a37cb41aad3ad937419",
+      "skillPath": "skills/gh-stack/SKILL.md",
+      "source": "github/gh-stack",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/github/gh-stack.git",
+      "updatedAt": "2026-12-08T19:08:39.648Z"
+    }
+  },
+  "version": 3
+}

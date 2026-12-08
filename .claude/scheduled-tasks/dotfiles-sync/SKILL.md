@@ -21,7 +21,8 @@ Work through these steps:
 ~/.config/git/ignore
 ~/.claude/settings.json
 ~/.claude/scheduled-tasks/ (all SKILL.md files)
-~/.claude/skills/ (all SKILL.md files)
+~/.claude/skills/ (whole skill folders, not just SKILL.md: mirror with rsync -a --delete --no-links --exclude .DS_Store ~/.claude/skills/ /Users/dan/Github/dotfiles/.claude/skills/ so scripts and references are kept and removed skills are dropped; symlinked skills come from skills.sh and are restored from its lock instead)
+~/.agents/.skill-lock.json (skills.sh lock; copy to .agents/.skill-lock.json in the repo)
 ~/.claude/CLAUDE.md
 ~/Library/Application Support/Code/User/settings.json
 ~/Library/Application Support/Code/User/mcp.json
