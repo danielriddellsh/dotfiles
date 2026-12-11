@@ -46,6 +46,8 @@ brew "jump"
 brew "just"
 # Little helper to run CNCF's k3s in Docker
 brew "k3d"
+# Modern load testing tool, using Go and JavaScript
+brew "k6"
 # Kubernetes command-line interface
 brew "kubernetes-cli"
 # Lazier way to manage everything docker
